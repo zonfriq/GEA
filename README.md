@@ -1,22 +1,25 @@
-# GEA Gestor Escolar Academico
+<p align="center"><img src="docs/cover.svg" alt="GEA · Gestión escolar en WordPress" width="880"></p>
 
-Tema de WordPress para gestión académica, convertido desde maquetas HTML estáticas con integración a una base de datos MySQL local.
+# GEA: Gestor Escolar Académico
 
-### Arquitectura del Proyecto
-*   **Directorio raíz:** `GEA-main/`
-*   **Empaquetado del tema:** `gea-theme.zip`
-*   **Documentación base:** `README.md`
-*   **Entorno:** Localhost (LocalWP / XAMPP) con motor PHP y MySQL.
+Prototipo de gestión escolar: lo que empezó como maquetas HTML se convirtió en un tema de WordPress conectado a una base de datos MySQL.
 
-### Despliegue y Configuración
+**[Ver el caso de estudio ↗](https://olus-software-robotics-olus1.vercel.app/gea.html) · **[Explorar el prototipo HTML ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)**** · **[Tema disponible en el repositorio](./gea-theme.zip)**
 
-1. **Gestión de Base de Datos:** Importar el volcado SQL preexistente en tu servidor MySQL local.
-2. **Instalación del Tema:** Extraer el contenido de `gea-theme.zip` o mover la carpeta `GEA-main/` hacia el directorio `/wp-content/themes/` de tu instalación local de WordPress[cite: 1].
-3. **Conexión de Credenciales:** Asegurar el enlace de la base de datos configurando el archivo `wp-config.php` en la raíz de WordPress:
+El prototipo web usa datos de ejemplo; para usar cuentas y datos conectados necesitás la instalación local.
 
-```php
-// Credenciales estándar para entorno local
-define( 'DB_NAME',     'nombre_bd_gea' );
-define( 'DB_USER',     'root' );
-define( 'DB_PASSWORD', '' );
-define( 'DB_HOST',     'localhost' );
+## Cómo probarlo en local
+
+**Necesitás:** una instalación local de WordPress, PHP y MySQL (por ejemplo, con LocalWP o XAMPP).
+
+1. Descargá `gea-theme.zip`, descomprimilo y colocá la carpeta del tema dentro de `wp-content/themes/` de tu instalación de WordPress.
+2. En el administrador, abrí **Apariencia → Temas** y activá GEA.
+3. Para las funciones que dependen de datos, necesitás el esquema o volcado de la base de datos del proyecto. No hay un archivo SQL independiente en la raíz del repositorio. Usá datos de prueba, no datos de estudiantes.
+4. Revisá que `wp-config.php` apunte a tu base MySQL local con tus propias credenciales. No subás ese archivo ni contraseñas al repositorio.
+
+## Contenido de este repositorio
+
+| Archivo | Contenido |
+| :--- | :--- |
+| `gea-theme.zip` | Paquete del tema de WordPress. |
+| `README.md` | Presentación y guía para arrancar. |
