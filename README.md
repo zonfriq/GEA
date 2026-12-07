@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/cover.svg" alt="GEA · Gestión escolar en WordPress" width="880"></p>
+<p align="center"><img src="docs/cover.webp" alt="GEA · Gestión escolar en WordPress" width="880"></p>
 
 # GEA: Gestor Escolar Académico
 
