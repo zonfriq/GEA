@@ -4,7 +4,7 @@
 
 Prototipo de gestión escolar: lo que empezó como maquetas HTML se convirtió en un tema de WordPress conectado a una base de datos MySQL.
 
-**[Ver el caso de estudio ↗](https://olus-software-robotics-olus1.vercel.app/gea.html) · **[Explorar el prototipo HTML ↗](https://olus-software-robotics-olus1.vercel.app/olus/assets/archive/gea/inicio.html)**** · **[Tema disponible en el repositorio](./gea-theme.zip)**
+**[Tema disponible en el repositorio](./gea-theme.zip)**
 
 El prototipo web usa datos de ejemplo; para usar cuentas y datos conectados necesitás la instalación local.
 
